@@ -15,11 +15,20 @@ Because a skill is plain Markdown, it is not tied to any one product. The same
 file can be loaded as a skill, pasted into a project's instructions, or used as
 the instructions for a custom assistant.
 
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [stampduty](skills/stampduty/) | Works out Indian stamp duty, state by state, on mergers, demergers, slump sales and other corporate restructuring. A research aid, not legal advice. |
+
 ## Repository layout
 
 ```
 skills/
   _template/        Starting point for a new skill
+    SKILL.md
+  stampduty/        Pan-India stamp duty analyser
+    README.md
     SKILL.md
 CONTRIBUTING.md     How to propose or improve a skill
 LICENSE             MIT
